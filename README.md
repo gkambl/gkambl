@@ -1,0 +1,81 @@
+# Gouresh Kamble
+
+**Cybersecurity advisor and threat investigator.** Founder of [Amon Dîn](https://amon-din.com/). Voorhout, Netherlands.
+
+I help organisations see what attackers already see about them (leaked logins, lookalike domains, exposed assets) and turn it into clear, prioritised action. More than six years in cyber security, from threat intelligence and SOC work to pre-sales, advisory and AI-assisted security workflows.
+
+---
+
+## Experience
+
+| | Role | What I do |
+|---|---|---|
+| **2025–Present** | **Founder and Principal Advisor, [Amon Dîn](https://amon-din.com/)** | Independent cybersecurity, AI and threat-intelligence advisory for the UK and the Netherlands |
+| **2019–Present** | **Director of Sales USA and Lead Threat Investigator, Hanco Global / HancoCyber** | Threat investigations, pre-sales and US go-to-market for managed security services |
+| **– Present** | **Recruiter and alumnus, Green River College (USA)** | Helps international students find an affordable route into US education |
+
+### Amon Dîn: Founder and Principal Advisor · 2025–Present
+- Advise organisations on threat intelligence, SOC and security-monitoring strategy, AI security and governance, M&A cyber due diligence, and incident support.
+- Advise clients across their whole cyber journey, including getting 24/7 monitoring in place. Multi-year advisory engagements with the same organisations served through HancoCyber: a major UK automotive marketplace, a UK mortgage-intelligence company, a US life-sciences retailer, and a legal-services firm (all anonymised).
+- Run cyber-awareness training for staff and boards, and published the free, browser-local **Signal Score** self-assessment.
+- Write **Signals**, a blog on threat intelligence and AI security in English and Dutch: [amon-din.com/blog](https://amon-din.com/blog/).
+
+### Hanco Global / HancoCyber: Director of Sales USA and Lead Threat Investigator · 2019–Present
+*Roles at this organisation since 2019 have included pre-sales consulting and SOC analysis (from 2021).*
+- Investigate ransomware groups, fraud and credential-theft operations, impersonation campaigns and malicious infrastructure, using SOCRadar, SIEM, OSINT, and dark-web and Telegram sources. Correlate evidence, document confidence and gaps, and recommend mitigations.
+- Translate cloud-exposure and threat-intelligence findings into business-focused risk narratives and next steps, and produce reports and assessments for technical and executive stakeholders.
+- Support discovery conversations, security assessments, stakeholder briefings and M&A security visibility, aligned to NIST, MITRE ATT&CK, SOC 2, GDPR, ISO 27001 and Cyber Essentials. Hands-on platform work across SOCRadar, UTM Stack, Qualys VMDR, Wazuh and Microsoft 365 Security.
+- Deliver deception technology, UTM Stack (open-source SIEM/XDR), takedown and brand protection, and VIP credential monitoring to those same clients: a major UK automotive marketplace, a UK mortgage-intelligence company, a US life-sciences retailer, and a legal-services firm (all anonymised).
+- In November 2026, ran a Qualys TotalAppSec (web application scanning) trial for the UK mortgage-intelligence company: configured six brand websites, completed a small test scan, and planned a scoped, safe discovery crawl with the client's web team (a single domain, a one-hour window, a 1,000-link cap, and form submission, brute-forcing and SmartScan disabled, with URL exclusions, a monitoring contact and stop criteria). Coordinated with the client's developers and the Qualys TAM.
+- Lead US sales for the business.
+
+### Green River College: Recruiter and alumnus · – Present
+- Represent the college as a recruiter and as an alumnus (AA completed in 2016).
+- Explain two routes into US higher education: a GAP-year programme starting in Washington State (including Hawaii), and a 2+2 transfer pathway (two years at Green River, then a university to finish the degree).
+
+---
+
+## Education
+
+- **MSc Cybersecurity Technologies**, Northumbria University, 2022
+- **BASc International Relations & Statistical Analysis**, University College Roosevelt, Netherlands, 2019
+- **AA**, Green River College, Washington State, USA, 2016
+
+---
+
+## Skills
+
+- **Threat intelligence and OSINT:** exposure and credential monitoring, dark-web and Telegram monitoring, infostealer analysis, lookalike-domain and brand-impersonation tracking, takedowns, external attack surface profiling; OpenCTI; MITRE ATT&CK and ThreatFox connectors
+- **Security operations:** SOC and 24/7 monitoring strategy, SIEM/XDR (UTM Stack, Wazuh), deception technology, Qualys TotalAppSec (WAS) and Qualys VMDR, Microsoft 365 Security, Elasticsearch operations, Docker Compose troubleshooting
+- **Governance and compliance:** NIST CSF 2.0, NIST 800-53, MITRE ATT&CK, SOC 2, GDPR, HIPAA, GLBA, CCPA/CPRA, ISO 27001, Cyber Essentials, Dutch Cyberbeveiligingswet supplier requirements
+- **AI security:** AI governance, agentic-AI risk, policy enforcement, prompt-injection and least-privilege guardrails for workflows
+- **Advisory and training:** M&A cyber due diligence, awareness training for staff and boards, social-engineering and phishing exercises, incident support, pre-sales and executive briefing
+- **Building:** TypeScript, React, Next.js, Vite, Tailwind, C# (MonoGame), GDScript, Godot 4, HTML/CSS, Cloudflare Pages, Docker Compose
+- **Languages:** English
+
+---
+
+## Featured projects
+
+- **[OROM](https://github.com/gkambl/orom)** (Godot 4, GDScript): a first-person SOC and cyber-defence game set on a station falling from orbit. Triage recon alerts, follow a playbook, and carry out physical follow-ups at an auth panel, server racks and a reactor.
+- **[Home SOC lab](https://github.com/gkambl/home-soc-lab)** (November 2026, personal): self-hosted OpenCTI on Docker Compose on a Mac, with Elasticsearch, RabbitMQ, Redis, MinIO, XTM One, and MITRE ATT&CK and ThreatFox connectors. Diagnosed a long-running outage caused by resource exhaustion (Elasticsearch using more than 4 GB of an ~8 GB Docker allocation), restored the stack, and verified it with an HTTP 200. The stack is running and awaiting more data sources and plugins. **Roadmap (not done):** capture home-network traffic (for example with Zeek or Suricata) and feed it into the SOC.
+- **Agentic SOC operations intelligence and reporting workflow** (Hanco): an AI-powered workflow that turns Microsoft Teams, Planner, Slack, ticket exports and security-platform evidence into structured operational intelligence and executive-ready reporting, with source hierarchy, conflict detection and read-only security guardrails.
+- **[Crucible](https://github.com/gkambl/crucible)**: local-first suspicious-content analyser. Drop an email, file or text and get a phishing and secrets risk score, all in the browser.
+- **[Iter](https://github.com/gkambl/Hanco-Cyber-Route-Planning-Web-Application)**: zoomable cyber flowchart mapping M365, Azure and AWS issues and fixes to NIST, MITRE ATT&CK, SOC 2, GDPR and more.
+- **[cyberisntreal](https://github.com/gkambl/cyberisntreal)**: a 2D SOC-analyst game in MonoGame where you spot attacks by comparing baseline and live logs.
+- **[matrixcyber](https://github.com/gkambl/matrixcyber)**: a cybersecurity tower-defence game in React and TypeScript.
+- **[Amon Dîn](https://amon-din.com/)**: the advisory's bilingual website, with the Signal Score assessment.
+
+---
+
+## Content and community
+
+- **LinkedIn:** I write about threat intelligence, AI security and regulation such as the Cyberbeveiligingswet: [linkedin.com/in/goureshkamble](https://www.linkedin.com/in/goureshkamble/)
+- **Signals blog:** [amon-din.com/blog](https://amon-din.com/blog/)
+- **Green River College:** recruiter and alumnus (AA completed in 2016).
+
+---
+
+## Get in touch
+
+Voorhout, Netherlands · [amon-din.com](https://amon-din.com/) · [gouresh@amon-din.com](mailto:gouresh@amon-din.com) · [LinkedIn](https://www.linkedin.com/in/goureshkamble/) · [Resume site](https://gkambl.github.io/)
