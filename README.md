@@ -55,6 +55,17 @@ I help organisations see what attackers already see about them (leaked logins, l
 
 ---
 
+## Case studies (anonymised)
+
+Delivered through HancoCyber (Hanco Global Solutions), with Amon Dîn advising. I was project manager on all four. Clients are anonymised.
+
+- **Project Hadrian: a London IP law firm** · Jan 2023 – Present. A ransomware attack had crippled business continuity and morale before we were brought in, and I expected more attacks as migrations widened the attack surface. We deployed Deceptive Bytes deception-based endpoint protection alongside the client's security team, to address human error in the workplace. **Result:** no successful attacks since January 2023.
+- **Project Hobbit: a UK motor insurer** · Jan 2023 – Present. The client wanted to know who was watching them, why one threat actor kept targeting them, whether employee passwords had been reset, and why phishing spiked in some periods. We deployed threat intelligence (SOCRadar) with monthly trend reporting and takedowns of imitation sites. **Result:** more than 100 imitation sites taken down, and an unplanned improvement in the company's brand image. Monitoring is ongoing, as malicious activity has not decreased.
+- **Project Hadrian 2.0: a US IP law firm** · Dec 2022 – Present. Repeated past attacks and the risk of human error led to deploying Deceptive Bytes deception technology to stop malicious links, emails and images reaching employees. **Result:** no successful attacks to date. Still running.
+- **Security Operations: several clients across several industries** · Mar 2022 – Present. Managed security operations with UTM Stack, Elastic, Qualys, Deceptive Bytes and SOCRadar. The hardest problems were about people rather than technology: getting people in on time, getting reports delivered, and liaising between clients and the team.
+
+---
+
 ## Featured projects
 
 - **[OROM](https://github.com/gkambl/orom)** (Godot 4, GDScript): a first-person SOC and cyber-defence game set on a station falling from orbit. Triage recon alerts, follow a playbook, and carry out physical follow-ups at an auth panel, server racks and a reactor.
